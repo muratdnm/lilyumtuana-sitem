@@ -6,98 +6,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tuana ❤️</title>
 <style>
-*{box-sizing:border-box}
-body{
-  margin:0;min-height:100vh;background:#08070b;
-  display:flex;justify-content:center;align-items:center;
-  overflow:hidden;font-family:Georgia,serif;color:white;
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #09070a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
 }
-.scene{position:relative;width:100%;max-width:500px;height:100vh;
-display:flex;flex-direction:column;align-items:center;justify-content:center}
-h1{font-size:clamp(25px,7vw,38px);color:#ffd8e8;
-text-align:center;text-shadow:0 0 18px #ff5ca8;margin:25px 12px}
-svg{width:min(95vw,440px);height:auto;overflow:visible}
-.bouquet{transform-origin:250px 390px;animation:sway 5s ease-in-out infinite}
-@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
-.petal{fill:#fff0f7;stroke:#f59ac4;stroke-width:2}
-.center{fill:#d91d75}
-.stem{stroke:#477b43;stroke-width:7;fill:none;stroke-linecap:round}
-.leaf{fill:#376c3c;stroke:#8ab66e;stroke-width:2}
-.butterfly{animation:fly 7s ease-in-out infinite}
-@keyframes fly{
-0%,100%{transform:translate(0,0)}
-25%{transform:translate(35px,-35px)}
-50%{transform:translate(-15px,-65px)}
-75%{transform:translate(-45px,-20px)}
+video {
+  width: min(100%, 520px);
+  max-height: 90vh;
+  object-fit: contain;
+  border-radius: 18px;
+  box-shadow: 0 0 35px rgba(255,130,180,.3);
 }
-.wing{transform-box:fill-box;transform-origin:right center;animation:flap .25s ease-in-out infinite alternate}
-.wing.left{transform-origin:left center}
-@keyframes flap{to{transform:scaleX(.15)}}
-.message{font-size:clamp(21px,6vw,30px);color:#ffc4df;
-text-align:center;text-shadow:0 0 12px #ff4e9c;margin:10px}
 </style>
 </head>
 <body>
-<div class="scene">
-<h1>Senin için… 🌸</h1>
-<svg viewBox="0 0 500 540" role="img" aria-label="Lilyum buketi ve kelebek">
-<g class="bouquet">
-<!-- Saplar -->
-<path class="stem" d="M250 390 Q210 290 130 160"/>
-<path class="stem" d="M250 390 Q245 270 250 125"/>
-<path class="stem" d="M250 390 Q290 270 370 165"/>
-<path class="stem" d="M250 390 Q180 300 90 260"/>
-<path class="stem" d="M250 390 Q320 300 410 260"/>
-<!-- Yapraklar -->
-<path class="leaf" d="M230 330 Q130 260 115 310 Q165 350 230 330"/>
-<path class="leaf" d="M270 340 Q350 260 385 300 Q340 355 270 340"/>
-<path class="leaf" d="M225 365 Q145 325 130 365 Q175 395 225 365"/>
-<path class="leaf" d="M275 365 Q355 325 370 365 Q325 395 275 365"/>
-<!-- Lilyum 1 -->
-<g transform="translate(130 155)">
-<path class="petal" d="M0 0 Q-65 -90 -18 -105 Q10 -75 0 0"/>
-<path class="petal" d="M0 0 Q-15 -115 20 -105 Q35 -65 0 0"/>
-<path class="petal" d="M0 0 Q55 -100 70 -65 Q55 -25 0 0"/>
-<path class="petal" d="M0 0 Q100 -25 85 10 Q45 30 0 0"/>
-<path class="petal" d="M0 0 Q-65 55 -80 20 Q-50 -15 0 0"/>
-<path class="petal" d="M0 0 Q-20 75 15 80 Q35 45 0 0"/>
-<circle class="center" r="10"/>
-</g>
-<!-- Lilyum 2 -->
-<g transform="translate(250 120) scale(1.1)">
-<path class="petal" d="M0 0 Q-65 -90 -18 -105 Q10 -75 0 0"/>
-<path class="petal" d="M0 0 Q-15 -115 20 -105 Q35 -65 0 0"/>
-<path class="petal" d="M0 0 Q55 -100 70 -65 Q55 -25 0 0"/>
-<path class="petal" d="M0 0 Q100 -25 85 10 Q45 30 0 0"/>
-<path class="petal" d="M0 0 Q-65 55 -80 20 Q-50 -15 0 0"/>
-<path class="petal" d="M0 0 Q-20 75 15 80 Q35 45 0 0"/>
-<circle class="center" r="10"/>
-</g>
-<!-- Lilyum 3 -->
-<g transform="translate(370 160)">
-<path class="petal" d="M0 0 Q-65 -90 -18 -105 Q10 -75 0 0"/>
-<path class="petal" d="M0 0 Q-15 -115 20 -105 Q35 -65 0 0"/>
-<path class="petal" d="M0 0 Q55 -100 70 -65 Q55 -25 0 0"/>
-<path class="petal" d="M0 0 Q100 -25 85 10 Q45 30 0 0"/>
-<path class="petal" d="M0 0 Q-65 55 -80 20 Q-50 -15 0 0"/>
-<path class="petal" d="M0 0 Q-20 75 15 80 Q35 45 0 0"/>
-<circle class="center" r="10"/>
-</g>
-<!-- Pembe buket bağı -->
-<path d="M220 385 Q250 355 280 385 Q250 410 220 385Z" fill="#f6a6c9"/>
-<path d="M235 390 Q200 430 190 450 Q235 440 250 400Z" fill="#f6a6c9"/>
-<path d="M265 390 Q300 430 310 450 Q265 440 250 400Z" fill="#f6a6c9"/>
-</g>
-<!-- Kelebek -->
-<g class="butterfly">
-<g transform="translate(350 240)">
-<ellipse class="wing left" cx="-9" cy="0" rx="13" ry="19" fill="#55bfff"/>
-<ellipse class="wing" cx="9" cy="0" rx="13" ry="19" fill="#2585ed"/>
-<path d="M0 -10 L0 12" stroke="#d7f4ff" stroke-width="3"/>
-</g>
-</g>
-</svg>
-<div class="message">Seni çok seviyorum canımın içi ❤️</div>
-</div>
+<video controls autoplay loop playsinline>
+  <source src="lilyum_web.mp4" type="video/mp4">
+  Tarayıcınız video oynatmayı desteklemiyor.
+</video>
 </body>
 </html>
